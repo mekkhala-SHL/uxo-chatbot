@@ -1,0 +1,6 @@
+chainlit
+openai
+psycopg2-binary
+python-dotenv
+pandas
+pgvector
